@@ -1,0 +1,380 @@
+:root {
+  --primary-color: #007bff; /* A nice blue, you can change this */
+  --secondary-color: #28a745; /* A vibrant green for accents */
+  --dark-color: #343a40; /* Dark gray */
+  --light-color: #f8f9fa; /* Light gray */
+  --white-color: #fff;
+}
+
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  color: #333;
+}
+
+/* Header/Navbar Styling */
+.navbar {
+  background-color: var(--dark-color) !important;
+  border-bottom: 3px solid var(--secondary-color);
+}
+
+.navbar-brand {
+  font-weight: bold;
+  font-size: 1.5rem;
+}
+
+.nav-link {
+  color: var(--white-color) !important;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: var(--secondary-color) !important;
+}
+
+.nav-item.active .nav-link {
+  color: var(--secondary-color) !important;
+  font-weight: bold;
+}
+
+/* Hero Section */
+.hero {
+  position: relative;
+  height: 90vh;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  overflow: hidden;
+}
+
+.hero-video {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  min-width: 100%;
+  min-height: 100%;
+  width: auto;
+  height: auto;
+  z-index: -100;
+  -ms-transform: translateX(-50%) translateY(-50%);
+  -moz-transform: translateX(-50%) translateY(-50%);
+  -webkit-transform: translateX(-50%) translateY(-50%);
+  transform: translateX(-50%) translateY(-50%);
+  background: url('../img/hero-bg.jpg') no-repeat center center/cover; /* Fallback image */
+}
+
+.hero-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(0, 0, 0, 0.5); /* Adjust opacity here */
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.7);
+}
+
+.hero h1 {
+  font-size: 4rem;
+  font-weight: 700;
+}
+
+.hero p {
+  font-size: 1.5rem;
+  font-weight: 300;
+  margin-bottom: 30px;
+}
+
+/* Why Choose Us Section */
+#why-choose-us {
+  padding: 5rem 0;
+}
+
+.feature-box {
+  text-align: center;
+  padding: 2rem;
+  border-radius: 10px;
+  transition: transform 0.3s ease-in-out;
+  background: #f8f9fa;
+}
+
+.feature-box:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.feature-box i {
+  font-size: 3rem;
+  color: var(--secondary-color);
+  margin-bottom: 1rem;
+}
+
+/* Featured Cars Carousel */
+#featured-cars {
+  background-color: #f8f9fa;
+  padding: 5rem 0;
+}
+
+.carousel-item img {
+  height: 400px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.carousel-caption {
+  background-color: rgba(0, 0, 0, 0.5);
+  border-radius: 10px;
+  padding: 1rem;
+}
+
+/* CTA Section */
+.cta {
+  background-color: #17a2b8;
+  color: white;
+  padding: 5rem 0;
+  text-align: center;
+}
+
+.cta h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+}
+
+/* Testimonials Section */
+#testimonials {
+  padding: 5rem 0;
+}
+
+.testimonial-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 2rem;
+  text-align: center;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.testimonial-card:hover {
+    transform: translateY(-5px);
+}
+
+.testimonial-img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 1rem;
+}
+
+/* Footer */
+footer {
+    padding: 2rem 0;
+}
+
+
+/* Home Page Styles-----------------------------------------------------------------*/
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa; /* Light gray background for a clean look */
+    color: #333;
+}
+
+/* Navbar Customizations */
+/*.navbar {
+    background: linear-gradient(to right, #2c3e50, #415a77);
+    transition: background-color 0.3s ease;
+}
+
+.navbar .nav-link {
+    color: #f8f9fa !important;
+    position: relative;
+    padding: 0.5rem 1rem;
+    transition: color 0.3s;
+}
+
+
+*/
+/* Hero Section */
+.hero {
+    position: relative;
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: #fff;
+    overflow: hidden;
+}
+
+.hero-video {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    min-width: 100%;
+    min-height: 100%;
+    width: auto;
+    height: auto;
+    transform: translateX(-50%) translateY(-50%);
+    z-index: -1;
+    filter: brightness(50%); /* Dim the video for text visibility */
+}
+
+.hero-content {
+    max-width: 800px;
+    padding: 20px;
+}
+
+.hero h1 {
+    font-size: 4rem;
+    font-weight: 700;
+    margin-bottom: 20px;
+    letter-spacing: 2px;
+}
+
+.hero p {
+    font-size: 1.5rem;
+    font-weight: 300;
+    margin-bottom: 30px;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #1abc9c;
+    border-color: #1abc9c;
+    transition: background-color 0.3s, border-color 0.3s;
+}
+.btn-primary:hover {
+    background-color: #16a085;
+    border-color: #16a085;
+}
+
+.btn-outline-light {
+    border-color: #f8f9fa;
+    color: #f8f9fa;
+    transition: background-color 0.3s, color 0.3s;
+}
+.btn-outline-light:hover {
+    background-color: #f8f9fa;
+    color: #343a40;
+}
+
+/* Why Choose Us Section */
+#why-choose-us {
+    background-color: #ffffff;
+}
+.feature-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    background-color: #1abc9c;
+    color: white;
+    margin-bottom: 1.5rem;
+}
+
+/* Featured Cars Section */
+#featured-cars {
+    background-color: #f8f9fa;
+}
+
+.carousel-caption {
+    background: rgba(0, 0, 0, 0.6);
+    padding: 1rem;
+    border-radius: 10px;
+}
+
+/* Testimonials Section */
+.testimonial-card {
+    background-color: #fff;
+    border: 1px solid #ddd;
+    border-radius: 15px;
+    padding: 2rem;
+    text-align: center;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease-in-out;
+}
+.testimonial-card:hover {
+    transform: translateY(-10px);
+}
+.testimonial-card .testimonial-img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-bottom: 1rem;
+    border: 3px solid #1abc9c;
+}
+
+/* Footer */
+footer {
+    background-color: #2c3e50;
+    color: #f8f9fa;
+}
+footer a {
+    color: #1abc9c;
+    text-decoration: none;
+}
+footer a:hover {
+    text-decoration: underline;
+}
+
+
+/*Inveyt\ory Page Styles-----------------------------------------------------------------*/
+/* Add these styles to your existing style.css file */
+
+.car-card {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    border: 1px solid #e0e0e0;
+}
+
+.car-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.15) !important;
+}
+
+.car-card .card-img-top {
+    height: 200px;
+    object-fit: cover; /* This ensures the image covers the area without distortion */
+}
+
+.car-card .card-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.car-card .card-title {
+    font-weight: 600;
+    color: #333;
+}
+
+.car-card .card-text {
+    flex-grow: 1;
+    color: #666;
+    font-size: 0.9rem;
+}
+
+.car-card .card-footer {
+    border-top: none; /* Remove the default top border on the card footer */
+    background-color: transparent; /* Make footer background transparent */
+}
+
+.price {
+    color: #28a745; /* A vibrant green for the price */
+    font-size: 1.25rem;
+    font-weight: bold;
+}
+
+#no-results {
+    color: #777;
+    margin-top: 50px;
+}
